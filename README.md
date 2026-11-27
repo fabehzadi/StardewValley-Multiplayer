@@ -118,10 +118,6 @@ This project was developed by a three-member team as part of the Advanced Progra
 - Mahshid Karimi
 Advanced Programming - Spring 2025
 
-## 🎯 Inspiration
-
-Inspired by [Stardew Valley](https://www.stardewvalley.net/), a farming and life simulation game.
-
 ## Original Repository
 
 Originally developed as a team project for the Advanced Programming course.
