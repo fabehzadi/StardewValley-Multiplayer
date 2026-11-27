@@ -113,16 +113,14 @@ StardewValley-Multiplayer/
 
 4. Run the desktop launcher from the `lwjgl3` module.
 
-## 👨‍💻 Team and Course
+## 👨‍💻 Team
 
 This project was developed by a three-member team as part of the Advanced Programming course.
 
-The project provided practical experience in:
-- Object-oriented programming and software design.
-- Game development with Java and LibGDX.
-- Client-server architecture and network programming.
-- Multithreading and concurrent communication.
-- Database integration and data management.
+- Fatemeh Behzadi Dil
+- Hannaneh Sheykhi
+- Mahshid Karimi
+Advanced Programming - Spring 2025
 
 ## 🎯 Inspiration
 
