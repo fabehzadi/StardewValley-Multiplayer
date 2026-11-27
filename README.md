@@ -125,3 +125,9 @@ Advanced Programming - Spring 2025
 ## 🎯 Inspiration
 
 Inspired by [Stardew Valley](https://www.stardewvalley.net/), a farming and life simulation game.
+
+## Original Repository
+
+Originally developed as a team project for the Advanced Programming course.
+
+[Original University Repository](https://github.com/advanced-programming-sut-2025/advanced-programming-phase-1-group-45)
