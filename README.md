@@ -103,10 +103,6 @@ StardewValley-Multiplayer/
 
 1. Clone the repository:
 
-   ```bash
-   git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-   ```
-
 2. Open the project in IntelliJ IDEA.
 
 3. Import or synchronize the Gradle project.
